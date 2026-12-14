@@ -1,0 +1,9 @@
+/.github
+/.venv
+/ollama
+/Notes
+/Audio_Archive
+/Audio_Inbox
+/repomix-output.txt
+/.vscode
+/**/__pycache__
