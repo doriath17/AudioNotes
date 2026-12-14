@@ -46,7 +46,7 @@ python3 main.py setup --ollama-model gemma3:12b
 Il comando esegue automaticamente:
 
 1. Verifica e installa eventuali pacchetti di sistema mancanti (`curl`, `zstd`, `python3-venv`) tramite `apt`.
-2. Crea l'ambiente virtuale `.venv` e installa `faster-whisper`, `watchdog` e `requests`.
+2. Crea l'ambiente virtuale `.venv` e installa `faster-whisper`, PyAV `<19` (richiesto dalla versione corrente di `faster-whisper`), `watchdog` e `requests`.
 3. Scarica il binario di **Ollama** in `~/AudioNotes/ollama` senza sporcare il sistema globale.
 4. Scarica il modello Ollama selezionato (predefinito: **`gemma3:4b`**) nella cartella isolata `~/AudioNotes/ollama/models`.
 

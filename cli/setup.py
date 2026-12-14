@@ -9,7 +9,7 @@ import config
 from cli.start import is_ollama_running, wait_for_ollama
 
 OLLAMA_DOWNLOAD_URL = "https://ollama.com/download/ollama-linux-amd64.tar.zst"
-PYTHON_PACKAGES = ("faster-whisper", "watchdog", "requests")
+PYTHON_PACKAGES = ("faster-whisper", "av<19", "watchdog", "requests")
 
 
 def run_command(command: list[str], **kwargs) -> None:
